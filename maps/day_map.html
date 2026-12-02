@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_afccfe1b8fdc80c2f015d736adcb3a3f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_afccfe1b8fdc80c2f015d736adcb3a3f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_afccfe1b8fdc80c2f015d736adcb3a3f = L.map(
+                "map_afccfe1b8fdc80c2f015d736adcb3a3f",
+                {
+                    center: [40.00755, 116.322416666667],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 12,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_38e44f3563176e8f4dba97afb8be40cc = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detectRetina": false, "maxNativeZoom": 19, "maxZoom": 19, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+        
+    
+            tile_layer_38e44f3563176e8f4dba97afb8be40cc.addTo(map_afccfe1b8fdc80c2f015d736adcb3a3f);
+        
+    
+            var marker_20a230b12a3fcbd2f8c0ba97c32bb723 = L.marker(
+                [40.00755, 116.322416666667],
+                {}
+            ).addTo(map_afccfe1b8fdc80c2f015d736adcb3a3f);
+        
+    
+        var custom_icon_958c9af4f8ab1842dfdc4bba417a5cfc = L.icon({"iconSize": [50, 50], "iconUrl": "https://cdn-icons-png.flaticon.com/512/1450/1450331.png"});
+        marker_20a230b12a3fcbd2f8c0ba97c32bb723.setIcon(custom_icon_958c9af4f8ab1842dfdc4bba417a5cfc);
+        
+    
+        var popup_f5c5088b061aa645b4508111cca24d17 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9dcd9cca6e82b9d307a0a40237c2c983 = $(`<div id="html_9dcd9cca6e82b9d307a0a40237c2c983" style="width: 100.0%; height: 100.0%;">Initial Start: bike at 2008-05-10 00:14:34</div>`)[0];
+                popup_f5c5088b061aa645b4508111cca24d17.setContent(html_9dcd9cca6e82b9d307a0a40237c2c983);
+            
+        
+
+        marker_20a230b12a3fcbd2f8c0ba97c32bb723.bindPopup(popup_f5c5088b061aa645b4508111cca24d17)
+        ;
+
+        
+    
+    
+            var marker_13e5e9cac399b817a33dcb7df1aec366 = L.marker(
+                [40.00755, 116.322416666667],
+                {}
+            ).addTo(map_afccfe1b8fdc80c2f015d736adcb3a3f);
+        
+    
+            var icon_517929e2c6acc01a232c7d952564b2ad = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "play", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_13e5e9cac399b817a33dcb7df1aec366.setIcon(icon_517929e2c6acc01a232c7d952564b2ad);
+        
+    
+        var popup_3c8622b4b48ca00303b8ae5931d18c19 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_df47c6af071c80cdcb7abeba1fab2247 = $(`<div id="html_df47c6af071c80cdcb7abeba1fab2247" style="width: 100.0%; height: 100.0%;">Start: bike at 2008-05-10 00:14:34</div>`)[0];
+                popup_3c8622b4b48ca00303b8ae5931d18c19.setContent(html_df47c6af071c80cdcb7abeba1fab2247);
+            
+        
+
+        marker_13e5e9cac399b817a33dcb7df1aec366.bindPopup(popup_3c8622b4b48ca00303b8ae5931d18c19)
+        ;
+
+        
+    
+    
+            var marker_9cbd2bfe548f76a57f09e1e16147b872 = L.marker(
+                [39.9771833333333, 116.33125],
+                {}
+            ).addTo(map_afccfe1b8fdc80c2f015d736adcb3a3f);
+        
+    
+            var icon_47a543fc2ec128def2659d62480efb8d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "stop", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_9cbd2bfe548f76a57f09e1e16147b872.setIcon(icon_47a543fc2ec128def2659d62480efb8d);
+        
+    
+        var popup_7a0e77267fab9021219662785e903fdb = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_8ef055d24154ae9cca538f0dfa871b6e = $(`<div id="html_8ef055d24154ae9cca538f0dfa871b6e" style="width: 100.0%; height: 100.0%;">End: bike at 2008-05-10 00:43:44</div>`)[0];
+                popup_7a0e77267fab9021219662785e903fdb.setContent(html_8ef055d24154ae9cca538f0dfa871b6e);
+            
+        
+
+        marker_9cbd2bfe548f76a57f09e1e16147b872.bindPopup(popup_7a0e77267fab9021219662785e903fdb)
+        ;
+
+        
+    
+    
+            var poly_line_8c137c137f7dac481a5e60ba715c7d5a = L.polyline(
+                [[40.00755, 116.322416666667], [39.9771833333333, 116.33125]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_afccfe1b8fdc80c2f015d736adcb3a3f);
+        
+    
+            var marker_1667baaf45b3ca36b99635868c5a6eff = L.marker(
+                [40.0013333333333, 116.325366666667],
+                {}
+            ).addTo(map_afccfe1b8fdc80c2f015d736adcb3a3f);
+        
+    
+            var icon_c7e677a440f2eb22270ca00a4d36b170 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "play", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_1667baaf45b3ca36b99635868c5a6eff.setIcon(icon_c7e677a440f2eb22270ca00a4d36b170);
+        
+    
+        var popup_1c75130d766817ab540166b7b7e4b63f = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_9694b9252b57a85d2b85356f0cc59693 = $(`<div id="html_9694b9252b57a85d2b85356f0cc59693" style="width: 100.0%; height: 100.0%;">Start: subway at 2008-05-10 07:11:34</div>`)[0];
+                popup_1c75130d766817ab540166b7b7e4b63f.setContent(html_9694b9252b57a85d2b85356f0cc59693);
+            
+        
+
+        marker_1667baaf45b3ca36b99635868c5a6eff.bindPopup(popup_1c75130d766817ab540166b7b7e4b63f)
+        ;
+
+        
+    
+    
+            var marker_6aedc40a3d6f678f7a83a257b99927c6 = L.marker(
+                [39.9758, 116.33095],
+                {}
+            ).addTo(map_afccfe1b8fdc80c2f015d736adcb3a3f);
+        
+    
+            var icon_fef802ae9a8ed422603da45c049eb5eb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "stop", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_6aedc40a3d6f678f7a83a257b99927c6.setIcon(icon_fef802ae9a8ed422603da45c049eb5eb);
+        
+    
+        var popup_6c2c26340f0ae15368d42a0783a8874a = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_45d600a8436b8c265d8f8287cf54fdc4 = $(`<div id="html_45d600a8436b8c265d8f8287cf54fdc4" style="width: 100.0%; height: 100.0%;">End: subway at 2008-05-10 07:44:04</div>`)[0];
+                popup_6c2c26340f0ae15368d42a0783a8874a.setContent(html_45d600a8436b8c265d8f8287cf54fdc4);
+            
+        
+
+        marker_6aedc40a3d6f678f7a83a257b99927c6.bindPopup(popup_6c2c26340f0ae15368d42a0783a8874a)
+        ;
+
+        
+    
+    
+            var poly_line_2dce51784383ac0726e2fd3ef2729925 = L.polyline(
+                [[40.0013333333333, 116.325366666667], [39.9758, 116.33095]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_afccfe1b8fdc80c2f015d736adcb3a3f);
+        
+    
+            var marker_d5020780ae7f0a2447159f124097fcae = L.marker(
+                [39.9782333333333, 116.328516666667],
+                {}
+            ).addTo(map_afccfe1b8fdc80c2f015d736adcb3a3f);
+        
+    
+            var icon_05c0f755a5249062cdf853cbadc2abad = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "play", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d5020780ae7f0a2447159f124097fcae.setIcon(icon_05c0f755a5249062cdf853cbadc2abad);
+        
+    
+        var popup_b6a1394282f5d62ca1330701e63e4d61 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_12828ce4c62b743c1a2b61e55aa6c0dc = $(`<div id="html_12828ce4c62b743c1a2b61e55aa6c0dc" style="width: 100.0%; height: 100.0%;">Start: bike at 2008-05-10 13:36:34</div>`)[0];
+                popup_b6a1394282f5d62ca1330701e63e4d61.setContent(html_12828ce4c62b743c1a2b61e55aa6c0dc);
+            
+        
+
+        marker_d5020780ae7f0a2447159f124097fcae.bindPopup(popup_b6a1394282f5d62ca1330701e63e4d61)
+        ;
+
+        
+    
+    
+            var marker_55a2f37862d5284f0bcea49be995c96f = L.marker(
+                [40.00765, 116.322516666667],
+                {}
+            ).addTo(map_afccfe1b8fdc80c2f015d736adcb3a3f);
+        
+    
+            var icon_1d13280677c42bdf67a9f9647ad4a69a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "stop", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_55a2f37862d5284f0bcea49be995c96f.setIcon(icon_1d13280677c42bdf67a9f9647ad4a69a);
+        
+    
+        var popup_394a1b6000129367ef61449e06c712ae = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_455fb3268fe19d4cb2f44247a1e0f294 = $(`<div id="html_455fb3268fe19d4cb2f44247a1e0f294" style="width: 100.0%; height: 100.0%;">End: bike at 2008-05-10 14:00:01</div>`)[0];
+                popup_394a1b6000129367ef61449e06c712ae.setContent(html_455fb3268fe19d4cb2f44247a1e0f294);
+            
+        
+
+        marker_55a2f37862d5284f0bcea49be995c96f.bindPopup(popup_394a1b6000129367ef61449e06c712ae)
+        ;
+
+        
+    
+    
+            var poly_line_5b0def199004c03e40fbbbf1e49aee1e = L.polyline(
+                [[39.9782333333333, 116.328516666667], [40.00765, 116.322516666667]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_afccfe1b8fdc80c2f015d736adcb3a3f);
+        
+</script>
+</html>
